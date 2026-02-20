@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/AlexanderGrooff/mermaid-ascii/pkg/diagram"
 	"github.com/mattn/go-runewidth"
+	"github.com/pancsta/mermaid-ascii/pkg/diagram"
 )
 
 const (

@@ -6,9 +6,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/AlexanderGrooff/mermaid-ascii/pkg/diagram"
-	"github.com/AlexanderGrooff/mermaid-ascii/pkg/diagram/testutil"
 	"github.com/mattn/go-runewidth"
+	"github.com/pancsta/mermaid-ascii/pkg/diagram"
+	"github.com/pancsta/mermaid-ascii/pkg/diagram/testutil"
 )
 
 // getTestDataPath returns the absolute path to testdata directory.

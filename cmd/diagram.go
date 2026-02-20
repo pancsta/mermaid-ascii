@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/AlexanderGrooff/mermaid-ascii/pkg/diagram"
-	"github.com/AlexanderGrooff/mermaid-ascii/pkg/sequence"
+	"github.com/pancsta/mermaid-ascii/pkg/diagram"
+	"github.com/pancsta/mermaid-ascii/pkg/sequence"
 )
 
 func DiagramFactory(input string) (diagram.Diagram, error) {
